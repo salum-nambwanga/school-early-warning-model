@@ -22,6 +22,8 @@ Can routine school data (prior-term score, attendance, continuous assessment, as
 
 141 of 400 students struggled, so flagging 80 can reach at most 57% of them.
 
+ ![Calibration plot](output/calibration.png)
+
 **How to read this:** the data were simulated so that attendance and assignments affect the outcome. The improvement over the baseline shows that the pipeline works. It is not evidence about real Tanzanian students.
 
 ## Run it

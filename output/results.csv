@@ -1,0 +1,3 @@
+"model","flagged","struggled","correctly_flagged","recall","precision","auc"
+"Prior score only",80,141,60,0.43,0.75,0.808
+"All four indicators",80,141,68,0.48,0.85,0.875
